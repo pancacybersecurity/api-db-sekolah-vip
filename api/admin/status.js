@@ -1,0 +1,2 @@
+import {db} from '../_db.js'; import {ensureSchema} from '../_schema.js'; import {validSession} from '../_auth.js';
+export default async function handler(req,res){try{await ensureSchema();const a=await db().query('SELECT 1 FROM app_admin WHERE id=1');return res.status(200).json({authenticated:await validSession(req),needsSetup:a.rowCount===0})}catch(e){return res.status(503).json({error:e.message||'Database belum siap'})}}

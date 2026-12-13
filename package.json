@@ -1,0 +1,9 @@
+{
+  "name": "school-data-api-v3",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev":"vercel dev"},
+  "dependencies": {"@vercel/node":"^5.3.10","adm-zip":"^0.5.16","csv-parse":"^5.6.0","pg":"^8.13.1"},
+  "devDependencies": {"vercel":"^39.2.0"}
+}
